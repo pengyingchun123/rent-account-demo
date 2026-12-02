@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>个人中心 · 账号速租</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="profile">
+
+<header>
+  <div class="wrap top">
+    <a class="brand" href="index.html">账号速租</a>
+    <nav aria-label="主导航">
+      <ul>
+        <li><a href="index.html" data-nav="index">首页</a></li>
+        <li><a href="list.html" data-nav="list">账号列表</a></li>
+        <li><a href="rules.html" data-nav="rules">平台规则</a></li>
+        <li><a href="profile.html" data-nav="profile">个人中心</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap narrow">
+    <h1 class="page-title">个人中心</h1>
+
+    <div class="panel" id="loginPanel" hidden>
+      <h2>登录</h2>
+      <p class="hint">演示用：输入任意 11 位手机号和 6 位以上密码即可登录。</p>
+      <form class="form" id="loginForm">
+        <div class="field">
+          <label for="phone">手机号</label>
+          <input id="phone" type="tel" inputmode="numeric" maxlength="11" placeholder="11 位手机号" autocomplete="username">
+        </div>
+        <div class="field">
+          <label for="pwd">密码</label>
+          <input id="pwd" type="password" placeholder="至少 6 位" autocomplete="current-password">
+        </div>
+        <button class="btn" type="submit">登录</button>
+      </form>
+      <div class="msg" id="loginMsg" hidden></div>
+    </div>
+
+    <div id="accountPanel" hidden>
+      <div class="panel welcome">
+        <p id="welcome"></p>
+        <button class="btn btn-ghost btn-inline" id="logout" type="button">退出登录</button>
+      </div>
+
+      <div class="panel">
+        <h2>我的订单</h2>
+        <p class="empty" id="noOrders" hidden>还没有订单，去 <a href="list.html">账号列表</a> 挑一个吧。</p>
+        <div id="orderList"></div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>仅用于教学演示，不涉及真实交易。</span>
+    <span>© 2026 账号速租 演示站</span>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>平台规则 · 账号速租</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="rules">
+
+<header>
+  <div class="wrap top">
+    <a class="brand" href="index.html">账号速租</a>
+    <nav aria-label="主导航">
+      <ul>
+        <li><a href="index.html" data-nav="index">首页</a></li>
+        <li><a href="list.html" data-nav="list">账号列表</a></li>
+        <li><a href="rules.html" data-nav="rules">平台规则</a></li>
+        <li><a href="profile.html" data-nav="profile">个人中心</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap narrow doc">
+    <h1 class="page-title">平台规则</h1>
+    <p class="lead">这里说明担保交易、租期、押金和违规处理的规则。本页内容为演示版本。</p>
+
+    <section aria-labelledby="r-escrow">
+      <h2 id="r-escrow">担保交易流程</h2>
+      <ol>
+        <li>下单后，租金和押金由平台暂存，账号尚未交付。</li>
+        <li>平台向你提供账号信息，你需在 2 小时内登录确认可以正常使用。</li>
+        <li>确认无误后，租金结算给出租方。租期内按规则使用账号。</li>
+        <li>到期归还账号，平台检查无违规后，押金原路退回。</li>
+      </ol>
+    </section>
+
+    <section aria-labelledby="r-period">
+      <h2 id="r-period">租期与折扣</h2>
+      <p>租期以天为单位，可选 1 天、3 天、7 天或 30 天。租期越长，单日租金越低：3 天 9.5 折，7 天 9 折，30 天 8 折。</p>
+    </section>
+
+    <section aria-labelledby="r-deposit">
+      <h2 id="r-deposit">押金规则</h2>
+      <p>每个账号的押金单独设定，在详情页和订单中都会显示。账号按时归还且无违规记录，押金原路退回。发生违规时，按下方规则扣除相应押金。</p>
+    </section>
+
+    <section aria-labelledby="r-violation">
+      <h2 id="r-violation">违规处理</h2>
+      <ul>
+        <li>私自修改账号密码、绑定手机或实名资料：扣除全部押金，并追究责任。</li>
+        <li>使用外挂、脚本或代练行为：扣除押金，因此导致的封号损失由违规方承担。</li>
+        <li>超过租期未归还：每超一天，按日租金的 2 倍扣除押金。</li>
+        <li>恶意投诉或虚假举报：限制使用平台功能。</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="r-real">
+      <h2 id="r-real">实名认证</h2>
+      <p>出租方和租用方都需要完成实名认证。平台只展示认证状态，不在页面中展示证件信息。</p>
+    </section>
+
+    <section aria-labelledby="r-faq">
+      <h2 id="r-faq">常见问题</h2>
+      <details>
+        <summary>下单后可以取消吗？</summary>
+        <p>待支付的订单可以直接取消。支付后进入租用中，就不能取消，只能按规则归还。</p>
+      </details>
+      <details>
+        <summary>为什么要交押金？</summary>
+        <p>押金用于保障账号安全。按时归还且无违规时，押金会全额退回。</p>
+      </details>
+      <details>
+        <summary>账号无法登录怎么办？</summary>
+        <p>先确认账号和密码是否正确。若仍无法登录，请在订单页联系客服。演示版暂未开放客服，正式上线后会在订单页提供入口。</p>
+      </details>
+    </section>
+
+    <section aria-label="平台声明">
+      <p class="notice"><strong>声明：</strong>本站为教学演示项目，页面中的账号、价格、订单和规则均为示例，不涉及真实交易。游戏账号租借可能违反部分游戏的用户协议，请勿用于实际交易。</p>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>仅用于教学演示，不涉及真实交易。</span>
+    <span>© 2026 账号速租 演示站</span>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

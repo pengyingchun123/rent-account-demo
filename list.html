@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>账号列表 · 账号速租</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="list">
+
+<header>
+  <div class="wrap top">
+    <a class="brand" href="index.html">账号速租</a>
+    <nav aria-label="主导航">
+      <ul>
+        <li><a href="index.html" data-nav="index">首页</a></li>
+        <li><a href="list.html" data-nav="list">账号列表</a></li>
+        <li><a href="rules.html" data-nav="rules">平台规则</a></li>
+        <li><a href="profile.html" data-nav="profile">个人中心</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <h1 class="page-title">账号列表</h1>
+    <p class="lead">选择游戏，再按价格或好评率筛选。</p>
+
+    <div class="filters">
+      <div class="chips" id="gameChips" aria-label="选择游戏"></div>
+      <div class="field">
+        <label for="q">搜索账号</label>
+        <input id="q" type="search" placeholder="例如：大师、微信区" autocomplete="off">
+      </div>
+      <div class="field">
+        <label for="price">价格（每天）</label>
+        <select id="price">
+          <option value="all">不限</option>
+          <option value="low">5 元以内</option>
+          <option value="mid">5 至 15 元</option>
+          <option value="high">15 元以上</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="sort">排序</label>
+        <select id="sort">
+          <option value="rating">好评率优先</option>
+          <option value="priceAsc">价格从低到高</option>
+          <option value="priceDesc">价格从高到低</option>
+          <option value="newest">最新上架</option>
+        </select>
+      </div>
+    </div>
+
+    <p class="result-line" id="resultCount"></p>
+    <div class="grid" id="resultGrid"></div>
+    <p class="empty" id="empty" hidden>没有符合条件的账号，试试放宽价格，或换个游戏。</p>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>仅用于教学演示，不涉及真实交易。</span>
+    <span>© 2026 账号速租 演示站</span>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

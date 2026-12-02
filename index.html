@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>账号速租 · 首页</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="index">
+
+<header>
+  <div class="wrap top">
+    <a class="brand" href="index.html">账号速租</a>
+    <nav aria-label="主导航">
+      <ul>
+        <li><a href="index.html" data-nav="index">首页</a></li>
+        <li><a href="list.html" data-nav="list">账号列表</a></li>
+        <li><a href="rules.html" data-nav="rules">平台规则</a></li>
+        <li><a href="profile.html" data-nav="profile">个人中心</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap hero">
+    <h1>按段位和租期，找到合适的游戏账号</h1>
+    <p class="lead">账号信息、租金和押金分开展示，下单前就能看清每一笔费用。</p>
+
+    <form class="search" id="homeSearch" role="search">
+      <label class="sr-only" for="homeQ">搜索游戏或账号</label>
+      <input id="homeQ" type="search" placeholder="搜索游戏或段位，例如：王者、钻石" autocomplete="off">
+      <button type="submit">搜索</button>
+    </form>
+
+    <div class="chips" aria-label="热门游戏">
+      <a class="chip" href="list.html?game=lol">英雄联盟</a>
+      <a class="chip" href="list.html?game=wzry">王者荣耀</a>
+      <a class="chip" href="list.html?game=hpjy">和平精英</a>
+      <a class="chip" href="list.html?game=genshin">原神</a>
+    </div>
+    <p class="hint">页面中的账号、价格和好评数据均为示例数据。</p>
+  </div>
+
+  <div class="wrap">
+    <section aria-labelledby="featured-title">
+      <div class="sec-head">
+        <h2 id="featured-title">热门账号</h2>
+        <a class="sec-link" href="list.html">查看全部</a>
+      </div>
+      <div class="grid" id="featured"></div>
+    </section>
+
+    <section aria-labelledby="why-title">
+      <h2 id="why-title">为什么选择我们</h2>
+      <div class="features">
+        <div class="feature"><b>担保交易</b><span>租金和押金先由平台保管，确认无误后再结算。</span></div>
+        <div class="feature"><b>实名认证</b><span>出租账号需完成实名认证，租用前可以查看认证状态。</span></div>
+        <div class="feature"><b>押金原路退回</b><span>账号按时归还且无违规记录，押金原路退回。</span></div>
+        <div class="feature"><b>按需选择租期</b><span>可选 1 天到 30 天，租期越长，单日租金越低。</span></div>
+      </div>
+    </section>
+
+    <section aria-labelledby="flow-title">
+      <h2 id="flow-title">租用流程</h2>
+      <div class="steps">
+        <div class="step"><b>1. 选择账号</b><span>按游戏、段位和价格筛选，打开详情查看区服与皮肤。</span></div>
+        <div class="step"><b>2. 支付押金</b><span>下单后完成支付，押金在账号归还后原路退回。</span></div>
+        <div class="step"><b>3. 开始游戏</b><span>按所选租期使用账号，到期前在个人中心完成归还。</span></div>
+      </div>
+    </section>
+
+    <section aria-label="租用须知">
+      <p class="notice"><strong>注意：</strong>租期内请勿修改账号密码、绑定信息或实名资料，违规将扣除押金。</p>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>仅用于教学演示，不涉及真实交易。</span>
+    <span>© 2026 账号速租 演示站</span>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

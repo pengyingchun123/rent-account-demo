@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>账号详情 · 账号速租</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="detail">
+
+<header>
+  <div class="wrap top">
+    <a class="brand" href="index.html">账号速租</a>
+    <nav aria-label="主导航">
+      <ul>
+        <li><a href="index.html" data-nav="index">首页</a></li>
+        <li><a href="list.html" data-nav="list">账号列表</a></li>
+        <li><a href="rules.html" data-nav="rules">平台规则</a></li>
+        <li><a href="profile.html" data-nav="profile">个人中心</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <p class="crumb"><a href="list.html">返回账号列表</a></p>
+
+    <div class="detail" id="detail">
+      <div class="panel">
+        <div class="acc-cover cover-lg" id="dCover"></div>
+        <h1 id="dTitle"></h1>
+        <div class="tags spaced" id="dTags"></div>
+
+        <h2 style="font-size:18px;margin-top:22px;margin-bottom:8px">账号信息</h2>
+        <dl class="spec" id="dSpec"></dl>
+        <p class="hint">账号信息以出租方实际提供为准，下单前请仔细核对。</p>
+      </div>
+
+      <div class="panel">
+        <h2>选择租期</h2>
+        <form id="orderForm">
+          <div class="opts" id="dOptions"></div>
+
+          <div class="sum">
+            <div class="sum-row"><span>租期</span><b id="sDays"></b></div>
+            <div class="sum-row"><span>租金</span><b id="sRent"></b></div>
+            <div class="sum-row"><span>押金（归还后退回）</span><b id="sDeposit"></b></div>
+            <div class="sum-total sum-row"><span>应付合计</span><span id="sTotal"></span></div>
+          </div>
+
+          <button class="btn" type="submit">立即下单</button>
+        </form>
+        <div class="msg" id="orderMsg" hidden></div>
+
+        <h2 style="font-size:18px;margin-top:24px;margin-bottom:4px">租用须知</h2>
+        <ul class="notes">
+          <li>下单后请在个人中心完成支付，租金和押金一并计算。</li>
+          <li>租期内请勿修改账号密码、绑定信息或实名资料。</li>
+          <li>到期前请归还账号，超时将按规则扣除押金。</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>仅用于教学演示，不涉及真实交易。</span>
+    <span>© 2026 账号速租 演示站</span>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
